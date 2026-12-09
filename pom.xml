@@ -21,7 +21,7 @@
     <version>1.0.0-SNAPSHOT</version>
     <name>spring-boot-crud-reference</name>
     <description>Reference CRUD REST API: Spring Web MVC, Spring Data JPA, Bean Validation, Flyway, OpenAPI</description>
-    <url>https://github.com/debajyoti-nath-eng/spring-boot-crud-reference</url>
+    <url>https://github.com/debajyoti-nath-eng/Spring-Boot-CRUD-Reference-Demo</url>
     <inceptionYear>2026</inceptionYear>
 
     <licenses>

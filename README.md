@@ -41,8 +41,8 @@ The domain is deliberately simple, a **Category 1 → N Product** catalogue, so 
 Prerequisites: JDK 17 or newer and Maven 3.9+. No database is needed.
 
 ```bash
-git clone https://github.com/debajyoti-nath-eng/spring-boot-crud-reference.git
-cd spring-boot-crud-reference
+git clone https://github.com/debajyoti-nath-eng/Spring-Boot-CRUD-Reference-Demo.git
+cd Spring-Boot-CRUD-Reference-Demo
 mvn spring-boot:run
 ```
 
