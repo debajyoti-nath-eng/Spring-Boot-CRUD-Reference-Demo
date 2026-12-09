@@ -1,0 +1,9 @@
+# MySQL profile (needs the driver from the "mysql" Maven profile):
+#   mvn -Pmysql spring-boot:run -Dspring-boot.run.profiles=mysql
+# Required environment variable: DB_PASSWORD. Optional: DB_URL, DB_USERNAME.
+# Uses its own database (crud_reference); create it first or let the URL flag create it if the user may.
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/crud_reference?createDatabaseIfNotExist=true}
+    username: ${DB_USERNAME:testuser}
+    password: ${DB_PASSWORD}

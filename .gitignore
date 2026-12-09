@@ -1,0 +1,14 @@
+target/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.log
+jmeter/results/
+jmeter/report/
+security-reports/
+.env
+# Stray file from "2>NUL" in Git Bash (Windows reserved name)
+/NUL
